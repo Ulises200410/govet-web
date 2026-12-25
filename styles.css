@@ -1,19 +1,19 @@
 :root {
   --fondo: #FFFFFF;
-  --superficie: #F4F8FC;
+  --superficie: #F2F7FC;
   --tarjeta: #FFFFFF;
-  --borde: #D8E4EF;
-  --texto: #16283D;
-  --muted: #526A80;
-  --teal: #0B7A6F;
-  --teal-oscuro: #09665D;
-  --ambar: #945A00;
-  --ambar-claro: #FFF4E2;
-  --info: #1D6FA8;
-  --exito: #1E7A4B;
-  --error: #B3261E;
-  --sombra: 0 6px 20px rgba(22, 40, 61, 0.08);
-  --radio: 10px;
+  --borde: #D5E3F0;
+  --texto: #102A43;
+  --muted: #64748B;
+  --teal: #0B6BCB;
+  --teal-oscuro: #095FA8;
+  --ambar: #C06A00;
+  --ambar-claro: #FDF1DA;
+  --info: #1E6FA8;
+  --exito: #127A5B;
+  --error: #C0392B;
+  --sombra: 0 10px 26px rgba(16, 42, 67, 0.10);
+  --radio: 14px;
   --display: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
   --mono: Consolas, "Courier New", monospace;
 }

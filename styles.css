@@ -1460,3 +1460,71 @@ html.alto-contraste :focus-visible { outline: 3px solid var(--ambar); }
   .cara.frente p, .pie-tarjeta, .duracion, .codigo { color: #111; }
   .seccion { padding: 20px 0; break-inside: avoid; }
 }
+
+/* ====== Simplificación 2026-12-26 ====== */
+.hero-simple{padding:56px 0 40px;background:linear-gradient(180deg,#F2F7FC 0%,#FFFFFF 100%);}
+.hero-simple .hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;}
+.hero-simple .lead{font-size:1.15rem;color:#334E68;max-width:620px;}
+.hero-puntos{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px;}
+.hero-puntos li{background:#fff;border:1px solid #D5E3F0;border-radius:10px;padding:10px 14px;color:#334E68;box-shadow:0 4px 10px rgba(16,42,67,.04);}
+.hero-foto-img{width:100%;max-width:520px;border-radius:18px;border:1px solid #D5E3F0;box-shadow:0 16px 36px rgba(16,42,67,.12);display:block;margin-left:auto;}
+.seccion{padding:56px 0;}
+.seccion-suave{background:#F2F7FC;}
+.lead-seccion{color:#486581;max-width:700px;margin-bottom:24px;}
+.servicios-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.servicio-card{background:#fff;border:1px solid #D5E3F0;border-radius:16px;padding:22px;box-shadow:0 8px 20px rgba(16,42,67,.06);}
+.servicio-card h3{margin:8px 0 6px;font-size:1.1rem;color:#102A43;}
+.servicio-card p{margin:0;color:#486581;}
+.servicio-icono{font-size:28px;line-height:1;}
+.precio{margin-top:12px !important;font-weight:800;color:#0B6BCB !important;font-size:1.1rem;}
+.precio span{font-weight:600;color:#64748B;font-size:.95rem;}
+.pasos-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0;}
+.paso{background:#fff;border:1px solid #D5E3F0;border-radius:16px;padding:22px;}
+.paso-num{width:36px;height:36px;border-radius:10px;background:#0B6BCB;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:10px;}
+.paso h3{margin:0 0 6px;color:#102A43;}
+.paso p{margin:0;color:#486581;}
+.centro{justify-content:center;}
+.equipo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+.equipo-card{background:#fff;border:1px solid #D5E3F0;border-radius:16px;padding:24px;box-shadow:0 8px 20px rgba(16,42,67,.06);}
+.equipo-foto{font-size:40px;margin-bottom:8px;}
+.equipo-rol{color:#0B6BCB !important;font-weight:700;margin-bottom:8px !important;}
+.faq-lista{display:grid;gap:12px;max-width:860px;}
+.faq-item{background:#fff;border:1px solid #D5E3F0;border-radius:12px;padding:14px 18px;}
+.faq-item summary{cursor:pointer;font-weight:700;color:#102A43;}
+.faq-item p{margin:10px 0 0;color:#486581;}
+.contacto-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start;}
+.contacto-datos p{margin:0 0 10px;color:#334E68;font-size:1.02rem;}
+.contacto-card{background:#F2F7FC;border:1px solid #D5E3F0;border-radius:16px;padding:24px;}
+.contacto-card h3{margin-top:0;color:#0B6BCB;}
+.muted{color:#64748B;}
+.footer-inner{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;border-top:1px solid #D5E3F0;color:#64748B;}
+.site-footer{padding:0 0 10px;}
+.wa-float{position:fixed;right:20px;bottom:20px;width:56px;height:56px;background:#127A5B;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(18,122,91,.35);z-index:50;text-decoration:none;}
+.wa-float:hover{background:#0F6A50;color:#fff;}
+.wa-float svg{width:28px;height:28px;}
+.btn-primario{background:#0B6BCB !important;color:#fff !important;border:1px solid #0B6BCB !important;}
+.btn-primario:hover{background:#095FA8 !important;color:#fff !important;}
+.btn-secundario{background:#fff !important;color:#102A43 !important;border:1px solid #D5E3F0 !important;}
+.btn-secundario:hover{background:#F2F7FC !important;}
+.btn-header{background:#0B6BCB !important;color:#fff !important;border-radius:10px;padding:10px 16px;text-decoration:none;font-weight:700;}
+.navegacion a{font-weight:600;color:#334E68;text-decoration:none;padding:8px 6px;}
+.navegacion a:hover{color:#0B6BCB;}
+@media (max-width: 900px){
+  .hero-simple .hero-inner,.servicios-grid,.pasos-grid,.equipo-grid,.contacto-grid{grid-template-columns:1fr;}
+  .hero-foto-img{margin:0;max-width:100%;}
+  .footer-inner{flex-direction:column;align-items:flex-start;}
+  .servicios-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width: 600px){
+  .servicios-grid{grid-template-columns:1fr;}
+  .acciones{flex-direction:column;align-items:stretch;}
+  .acciones .btn{width:100%;text-align:center;justify-content:center;}
+}
+@media (max-width: 900px){
+  .navegacion{display:none;flex-direction:column;gap:6px;padding:12px 0;}
+  .navegacion.abierta{display:flex;}
+  .menu-toggle{display:inline-flex;}
+}
+@media (min-width: 901px){
+  .menu-toggle{display:none;}
+}

@@ -1528,3 +1528,14 @@ html.alto-contraste :focus-visible { outline: 3px solid var(--ambar); }
 @media (min-width: 901px){
   .menu-toggle{display:none;}
 }
+
+/* Ajustes finales de la página simple */
+.eyebrow{display:inline-block;margin:0 0 10px;font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#0B6BCB;}
+.site-header .header-inner{gap:12px;}
+@media (max-width: 600px){
+  .btn-header{display:none;}
+  .hero-simple{padding:34px 0 28px;}
+  .seccion{padding:38px 0;}
+  .site-header .header-inner{min-height:64px;}
+  .marca img{width:130px;height:auto;}
+}
